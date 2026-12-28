@@ -12,6 +12,7 @@ function itemValido(item) {
     const p = produtoPorId.get(item.id);
     if (!p || !(Number.isInteger(item.qtd) && item.qtd > 0) || typeof item.obs !== "string") return false;
     const grupos = gruposDoProduto(p) || [];
+    if (grupos.some(g => g.obrigatorio && !item.opcoes[g.grupo]?.length)) return false;
     return Object.entries(item.opcoes).every(([nome, escolhas]) => {
         const g = grupos.find(x => x.grupo === nome);
         return g && escolhas.length <= (g.max || Infinity) && escolhas.every(e => g.opcoes.some(o => o.nome === e));
@@ -34,20 +35,20 @@ function extrasDoItem(item) {
         .reduce((s, o) => s + (o.preco || 0), 0);
 }
 
-// Valor conhecido do item: preço do produto (se houver) + extras, vezes a quantidade
+// Valor conhecido do item: preço do produto (se houver) + opções com preço, vezes a quantidade
 const valorDoItem = item => ((produtoPorId.get(item.id).preco || 0) + extrasDoItem(item)) * item.qtd;
 
 function textoValor(item) {
-    if (produtoPorId.get(item.id).preco !== null) return reais(valorDoItem(item));
+    if (!precoAConsultar(produtoPorId.get(item.id))) return reais(valorDoItem(item));
     const extras = valorDoItem(item);
     return extras ? `a consultar + ${reais(extras)}` : "a consultar";
 }
 
-function resumoDaSacola() {
+function resumoDaSacola(itens = sacola) {
     return {
-        soma: sacola.reduce((s, item) => s + valorDoItem(item), 0),
-        temConsulta: sacola.some(item => produtoPorId.get(item.id).preco === null),
-        unidades: sacola.reduce((s, item) => s + item.qtd, 0)
+        soma: itens.reduce((s, item) => s + valorDoItem(item), 0),
+        temConsulta: itens.some(item => precoAConsultar(produtoPorId.get(item.id))),
+        unidades: itens.reduce((s, item) => s + item.qtd, 0)
     };
 }
 

@@ -18,9 +18,9 @@ All site text, code comments, identifiers, JSON keys and script messages are in 
 - `produtos.json`: source of truth for the menu, store name and minimum order. `id` is unique across the catalogue; `mais_pedidos` lists product `id`s. `descricao` can be `null`.
 - `catalogo.js` (`CATALOGO`, `FOTOS`): generated from `produtos.json` + `imagens/<id>.<ext>`. Never edit by hand. It exists because `fetch` of a JSON file is blocked on `file://`.
 - `loja.js` (`LOJA`): everything specific to one restaurant (brand colour, logo, cover, delivery time, opening hours, WhatsApp, contacts). Loaded directly. Each future restaurant will have its own brand, so never hard-code a brand colour or store detail elsewhere.
-- `adicionais.js` (`ADICIONAIS`): options for the customisation window. Rules by product `id` win over rules by category name. An empty list opens the window with notes only; a product with no rule is added directly.
+- `adicionais.js` (`ADICIONAIS`): options for the customisation window. Rules by product `id` win over rules by category name. An empty list opens the window with notes only; a product with no rule is added directly. `obrigatorio` forces one choice and, when the product's `preco` is `null`, the option's price is the item's price ("A partir de"); `porUnidade` gives each option its own − / + and adds one order line per option. `sugestoes` lists drink `id`s offered in the window, by category. Keep each product rule on one line: `atualizar-site.ps1` reads them.
 
-`preco` is a number in BRL or `null` (nearly all pastéis and massas, and all sucos). `null` shows as "Consultar preço" and as "itens a consultar" in totals; never show it as R$ 0,00.
+`preco` is a number in BRL or `null` (nearly all pastéis, and all sucos). Unless an `obrigatorio` option sets the price, `null` shows as "Consultar preço" and as "itens a consultar" in totals; never show it as R$ 0,00.
 
 ## Code (`js/`)
 

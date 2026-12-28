@@ -33,9 +33,7 @@ const secoes = [
 const fotoOuDesenho = p => FOTOS[p.id] ? `<img src="${FOTOS[p.id]}" alt="" loading="lazy">` : `${desenho(p.categoria)}<span class="sem-foto">Sem foto</span>`;
 
 function cartao(p) {
-    const preco = p.preco === null
-        ? '<span class="preco-consultar">Consultar preço</span>'
-        : `<span class="preco">${reais(p.preco)}</span>`;
+    const preco = `<span class="${precoAConsultar(p) ? "preco-consultar" : "preco"}">${textoPreco(p)}</span>`;
     return `<article class="produto${gruposDoProduto(p) ? " personalizavel" : ""}" data-id="${p.id}">
         <div class="produto-foto">${fotoOuDesenho(p)}</div>
         <h3>${p.nome}</h3>

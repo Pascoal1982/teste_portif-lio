@@ -76,7 +76,7 @@ const CATALOGO = {
           "ordem": 2,
           "nome": "Batata frita especial",
           "descricao": "Batata frita coberta por cheddar e bacon",
-          "preco": 20.0
+          "preco": 27.0
         },
         {
           "id": 8,
@@ -525,7 +525,7 @@ const CATALOGO = {
           "id": 67,
           "ordem": 15,
           "nome": "Cervejas",
-          "descricao": null,
+          "descricao": "Budweiser, Spaten, Heineken, Stella, Corona e Corona zero",
           "preco": null
         }
       ]

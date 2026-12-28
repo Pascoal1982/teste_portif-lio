@@ -117,15 +117,27 @@ if ($padrao.IsMatch($codigo)) {
 
 $adicionais = Get-Content -LiteralPath (Join-Path $projeto 'dados/adicionais.js') -Raw -Encoding utf8
 $cardapio = Get-Content -LiteralPath (Join-Path $projeto 'js/cardapio.js') -Raw -Encoding utf8
+# Sem preço próprio, mas com opção obrigatória que tem preço (ex.: tamanho da massa)
+$comPrecoNaOpcao = @([regex]::Matches($adicionais, '(?m)^\s*(\d+):\s*\[.*obrigatorio: true') | ForEach-Object { [long]$_.Groups[1].Value })
 foreach ($p in $novos) {
     if (-not $fotos.Contains("$($p.id)")) { "AVISO   $($p.id) $($p.nome): sem foto, vai aparecer um desenho com 'Sem foto'" }
-    if ($null -eq $p.preco) { "AVISO   $($p.id) $($p.nome): sem preço, vai aparecer 'Consultar preço'" }
+    if ($null -eq $p.preco -and $p.id -notin $comPrecoNaOpcao) { "AVISO   $($p.id) $($p.nome): sem preço, vai aparecer 'Consultar preço'" }
 }
 $produtos | Where-Object { $_.descricao -match 'escolha até' -and $adicionais -notmatch "(?m)^\s*$($_.id):\s*\[" } |
     ForEach-Object { "AVISO   $($_.id) $($_.nome): a descrição fala em escolhas, mas falta a regra no adicionais.js" }
 foreach ($c in @($produtos.categoria | Sort-Object -Unique | Where-Object { $_ -notin $antes.categoria })) {
     if (-not $cardapio.Contains("`"$c`":")) { "AVISO   categoria nova '$c': sem desenho próprio em js/cardapio.js (usa o de pastel)" }
     if (-not $adicionais.Contains("`"$c`":")) { "AVISO   categoria nova '$c': sem regra no adicionais.js (o + adiciona direto)" }
+}
+
+# Cadastro incompleto no cardápio inteiro, não só nos produtos novos
+$pendencias = [ordered]@{
+    'Sem foto'      = @($produtos | Where-Object { -not $fotos.Contains("$($_.id)") })
+    'Sem preço'     = @($produtos | Where-Object { $null -eq $_.preco -and $_.id -notin $comPrecoNaOpcao })
+    'Sem descrição' = @($produtos | Where-Object { -not $_.descricao })
+}
+foreach ($t in $pendencias.Keys) {
+    if ($pendencias[$t]) { "FALTA   $t ($($pendencias[$t].Count)): $(($pendencias[$t] | ForEach-Object { "$($_.id) $($_.nome)" }) -join ', ')" }
 }
 
 "Site atualizado: $($produtos.Count) produtos, $($fotos.Count) com foto."

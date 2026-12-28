@@ -629,6 +629,16 @@ body:has(.janela[open]) {
     white-space: nowrap;
 }
 
+.opcao-unidade {
+    cursor: default;
+}
+
+.grupo-aviso {
+    padding: 10px 12px 0;
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
 .observacoes {
     display: block;
     margin-top: 20px;

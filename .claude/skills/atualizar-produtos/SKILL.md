@@ -55,6 +55,7 @@ Para trocar uma foto que já existe, a antiga (`imagens/<id>.*`) precisa sair, s
 Em `dados/adicionais.js`, as regras por `id` valem mais que as da categoria.
 
 - **Descrição com "Escolha até..." (açaís):** crie a regra do `id` em `produtos` com os limites da descrição, copiando o formato de um açaí existente.
+- **Preço por tamanho ou marca (massas, cervejas):** deixe `preco: null` no `produtos.json`, ponha os preços em um grupo e crie a regra do `id` com `obrigatorio: true` em uma linha só, copiando a de uma massa existente.
 - **Pastéis, entradas, massas e burgers:** já herdam a regra da categoria.
 - **Bebidas e sucos:** entram direto na sacola, sem regra.
 
