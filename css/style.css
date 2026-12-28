@@ -279,6 +279,8 @@ header {
     position: relative;
     display: grid;
     place-items: center;
+    align-content: center;
+    gap: 6px;
     aspect-ratio: 4 / 3;
     background: var(--cor-clara);
     color: color-mix(in srgb, var(--cor) 45%, white);
@@ -294,6 +296,12 @@ header {
 
 .produto-foto svg {
     width: 50%;
+}
+
+.sem-foto {
+    color: var(--texto-suave);
+    font-size: 0.875rem;
+    font-weight: 600;
 }
 
 .produto h3 {
@@ -901,7 +909,13 @@ body:has(.janela[open]) {
     }
 
     .produto-foto svg {
-        width: 70%;
+        width: 60%;
+    }
+
+    /* Em cima do desenho, para o + não cobrir */
+    .sem-foto {
+        order: -1;
+        font-size: 0.8125rem;
     }
 
     /* O + fica no canto da foto */

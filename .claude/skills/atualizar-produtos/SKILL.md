@@ -46,7 +46,7 @@ Se o usuário já adicionou o produto, siga em frente. Se ele só descreveu o pr
   }
 ```
 
-- **Sem foto:** siga em frente; o site mostra um desenho da categoria. Avise no final.
+- **Sem foto:** siga em frente; o site mostra um desenho da categoria com o texto "Sem foto". Avise no final.
 
 Para trocar uma foto que já existe, a antiga (`imagens/<id>.*`) precisa sair, senão o script a mantém. Confirme com o usuário antes de apagar.
 

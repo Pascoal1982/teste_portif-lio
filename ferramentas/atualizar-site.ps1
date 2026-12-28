@@ -118,7 +118,7 @@ if ($padrao.IsMatch($codigo)) {
 $adicionais = Get-Content -LiteralPath (Join-Path $projeto 'dados/adicionais.js') -Raw -Encoding utf8
 $cardapio = Get-Content -LiteralPath (Join-Path $projeto 'js/cardapio.js') -Raw -Encoding utf8
 foreach ($p in $novos) {
-    if (-not $fotos.Contains("$($p.id)")) { "AVISO   $($p.id) $($p.nome): sem foto, vai aparecer um desenho" }
+    if (-not $fotos.Contains("$($p.id)")) { "AVISO   $($p.id) $($p.nome): sem foto, vai aparecer um desenho com 'Sem foto'" }
     if ($null -eq $p.preco) { "AVISO   $($p.id) $($p.nome): sem preço, vai aparecer 'Consultar preço'" }
 }
 $produtos | Where-Object { $_.descricao -match 'escolha até' -and $adicionais -notmatch "(?m)^\s*$($_.id):\s*\[" } |

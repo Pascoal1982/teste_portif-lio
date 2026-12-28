@@ -30,7 +30,7 @@ const secoes = [
     ...CATALOGO.categorias.map(c => ({ id: `categoria-${c.ordem}`, nome: c.nome, itens: produtos.filter(p => p.categoria === c.nome) }))
 ];
 
-const fotoOuDesenho = p => FOTOS[p.id] ? `<img src="${FOTOS[p.id]}" alt="" loading="lazy">` : desenho(p.categoria);
+const fotoOuDesenho = p => FOTOS[p.id] ? `<img src="${FOTOS[p.id]}" alt="" loading="lazy">` : `${desenho(p.categoria)}<span class="sem-foto">Sem foto</span>`;
 
 function cartao(p) {
     const preco = p.preco === null
