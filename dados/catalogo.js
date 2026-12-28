@@ -609,7 +609,6 @@ const FOTOS = {
   "40": "imagens/40.jpg",
   "41": "imagens/41.jpg",
   "42": "imagens/42.jpg",
-  "43": "imagens/43.jpg",
   "44": "imagens/44.jpg",
   "45": "imagens/45.jpg",
   "46": "imagens/46.jpg",
