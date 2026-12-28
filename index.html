@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kibite, o site de compras online da Arriégua.">
+    <title>Kibite | Compras online da Arriégua</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Topo: os dados vêm do dados/loja.js -->
+    <header id="inicio">
+        <div class="barra">
+            <a href="#inicio" class="marca">Kibite</a>
+            <nav class="links" aria-label="Menu principal">
+                <a href="#como-funciona">Como funciona</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+        <div class="capa" id="capa"></div>
+        <div class="loja">
+            <div class="loja-logo" id="loja-logo"></div>
+            <div class="loja-dados">
+                <h1 id="loja-nome"></h1>
+                <ul class="loja-info">
+                    <li class="status" id="loja-status"></li>
+                    <li>Entrega: <strong id="loja-entrega"></strong></li>
+                    <li>Pedido mínimo: <strong id="loja-minimo"></strong></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="barra-busca" role="search">
+        <input class="busca" id="busca" type="search" placeholder="Buscar no cardápio" aria-label="Buscar no cardápio">
+    </div>
+
+    <div class="pagina" id="pagina">
+
+        <!-- Categorias, produtos e pedido são preenchidos pelos arquivos da pasta js -->
+        <nav class="categorias" id="categorias" aria-label="Categorias"></nav>
+
+        <main>
+            <p class="aviso" id="sem-resultado" role="status" hidden></p>
+            <div id="cardapio"></div>
+        </main>
+
+        <aside class="pedido" id="pedido" aria-label="Seu pedido">
+            <div class="pedido-topo">
+                <h2 id="pedido-titulo" tabindex="-1">Seu pedido</h2>
+                <button type="button" class="fechar" id="fechar-pedido">Fechar</button>
+            </div>
+            <ul class="pedido-itens" id="pedido-itens"></ul>
+            <label class="agendar" id="agendar" hidden>
+                <span>A loja está fechada agora. Para quando é a entrega?</span>
+                <select id="agendar-hora"></select>
+            </label>
+            <p class="total"><span>Total</span> <strong id="total"></strong></p>
+            <button type="button" class="botao" id="finalizar">Finalizar pedido</button>
+            <p class="pedido-nota" id="pedido-nota" role="status"></p>
+        </aside>
+
+    </div>
+
+    <!-- Como funciona -->
+    <section id="como-funciona" class="como-funciona">
+        <h2>Como funciona</h2>
+        <ol>
+            <li>Escolha os produtos.</li>
+            <li>Adicione ao seu pedido.</li>
+            <li>Confirme a compra.</li>
+        </ol>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="rodape">
+        <h2>Contato</h2>
+        <div id="contato-dados"></div>
+        <p class="direitos">&copy; 2026 Arriégua</p>
+        <p class="assinatura">Cardápio digital por Kibite</p>
+    </footer>
+
+    <!-- Só no celular: barra fixa que abre o pedido -->
+    <button type="button" class="barra-pedido" id="barra-pedido" hidden>
+        <span class="barra-quantidade" id="barra-quantidade"></span>
+        <span>Ver sacola</span>
+        <strong id="barra-total"></strong>
+    </button>
+
+    <!-- Personalização: aberta e preenchida pelo js/janela.js -->
+    <dialog class="janela" id="janela" aria-labelledby="janela-nome">
+        <form class="janela-form" id="janela-form">
+            <div class="janela-topo">
+                <div class="produto-foto" id="janela-foto"></div>
+                <div>
+                    <h2 id="janela-nome" tabindex="-1"></h2>
+                    <p class="preco" id="janela-preco"></p>
+                </div>
+                <button type="button" class="fechar" id="janela-fechar">Fechar</button>
+            </div>
+            <div class="janela-corpo" id="janela-corpo">
+                <p class="descricao" id="janela-descricao"></p>
+                <div id="janela-grupos"></div>
+                <label class="observacoes">
+                    <span>Observações</span>
+                    <textarea id="janela-obs" rows="2" maxlength="200" placeholder="Ex.: sem cebola"></textarea>
+                </label>
+            </div>
+            <div class="janela-rodape">
+                <span class="quantidade">
+                    <button type="button" id="janela-menos" aria-label="Diminuir quantidade">−</button>
+                    <b id="janela-qtd" aria-live="polite">1</b>
+                    <button type="button" id="janela-mais" aria-label="Aumentar quantidade">+</button>
+                </span>
+                <button type="submit" class="botao" id="janela-adicionar"></button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="dados/loja.js"></script>
+    <script src="dados/adicionais.js"></script>
+    <script src="dados/catalogo.js"></script>
+    <script src="js/base.js"></script>
+    <script src="js/topo.js"></script>
+    <script src="js/janela.js"></script>
+    <script src="js/cardapio.js"></script>
+    <script src="js/agendamento.js"></script>
+    <script src="js/pedido.js"></script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+[
+  {
+    "id": 1,
+    "categoria": "Açaí na Tigela",
+    "nome": "Tigela de Açaí 300g",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1786454979622blob"
+  },
+  {
+    "id": 2,
+    "categoria": "Açaí na Tigela",
+    "nome": "Tigela de Açaí 500g",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1786454387171blob"
+  },
+  {
+    "id": 3,
+    "categoria": "Açaí no Copo",
+    "nome": "Copo de Açaí 300ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1786233681750blob"
+  },
+  {
+    "id": 4,
+    "categoria": "Açaí no Copo",
+    "nome": "Copo de Açaí 400ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1786234499229blob"
+  },
+  {
+    "id": 5,
+    "categoria": "Açaí no Copo",
+    "nome": "Copo de Açaí 500ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1786236412973blob"
+  },
+  {
+    "id": 6,
+    "categoria": "Entradas",
+    "nome": "Batata frita tradicional",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761768867295blob"
+  },
+  {
+    "id": 7,
+    "categoria": "Entradas",
+    "nome": "Batata frita especial",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1764639237395blob"
+  },
+  {
+    "id": 8,
+    "categoria": "Entradas",
+    "nome": "Onion rings (tradicional)",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761769566561blob"
+  },
+  {
+    "id": 9,
+    "categoria": "Entradas",
+    "nome": "Onion rings especial",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761769586499blob"
+  },
+  {
+    "id": 10,
+    "categoria": "Entradas",
+    "nome": "Bolinha de queijo",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1764796087105blob"
+  },
+  {
+    "id": 11,
+    "categoria": "Entradas",
+    "nome": "Quibe de carne do sol",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1764796128546blob"
+  },
+  {
+    "id": 12,
+    "categoria": "Entradas",
+    "nome": "Coxinha de frango",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1764796592249blob"
+  },
+  {
+    "id": 13,
+    "categoria": "Entradas",
+    "nome": "CARNE COM FRITAS",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1764639868914blob"
+  },
+  {
+    "id": 14,
+    "categoria": "Pastéis Especiais",
+    "nome": "Fogo do sertao",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303855589blob"
+  },
+  {
+    "id": 15,
+    "categoria": "Pastéis Especiais",
+    "nome": "Camarão do sertão",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303471476blob"
+  },
+  {
+    "id": 16,
+    "categoria": "Pastéis Especiais",
+    "nome": "Esticado",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756318549339blob"
+  },
+  {
+    "id": 17,
+    "categoria": "Pastéis Especiais",
+    "nome": "Arriégua",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303963386blob"
+  },
+  {
+    "id": 18,
+    "categoria": "Pastéis Especiais",
+    "nome": "Arretado de Frango",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756315914435blob"
+  },
+  {
+    "id": 19,
+    "categoria": "Pastéis Especiais",
+    "nome": "Arretado de Carne",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756305559296blob"
+  },
+  {
+    "id": 20,
+    "categoria": "Pastéis Especiais",
+    "nome": "Cangaceiro",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303584933blob"
+  },
+  {
+    "id": 21,
+    "categoria": "Pastéis Especiais",
+    "nome": "Maria Bonita",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756302772441blob"
+  },
+  {
+    "id": 22,
+    "categoria": "Pastéis Especiais",
+    "nome": "Cearense",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303707260blob"
+  },
+  {
+    "id": 23,
+    "categoria": "Pastéis Especiais",
+    "nome": "Nordestino",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756302667929blob"
+  },
+  {
+    "id": 24,
+    "categoria": "Pastéis Especiais",
+    "nome": "Avexado",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756302262920blob"
+  },
+  {
+    "id": 25,
+    "categoria": "Pastéis Especiais",
+    "nome": "Sertanejo",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756302227374blob"
+  },
+  {
+    "id": 26,
+    "categoria": "Pastéis Especiais",
+    "nome": "Vaqueiro",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756302947885blob"
+  },
+  {
+    "id": 27,
+    "categoria": "Pastéis Especiais",
+    "nome": "Lampião",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756302947885blob"
+  },
+  {
+    "id": 28,
+    "categoria": "Pastéis Especiais",
+    "nome": "Arroxado",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303913185blob"
+  },
+  {
+    "id": 29,
+    "categoria": "Pastéis Especiais",
+    "nome": "Aperreado",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756303654579blob"
+  },
+  {
+    "id": 30,
+    "categoria": "Pastéis Especiais",
+    "nome": "Oxente",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756304404174blob"
+  },
+  {
+    "id": 31,
+    "categoria": "Pastéis Especiais",
+    "nome": "Vixe maria",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756304456600blob"
+  },
+  {
+    "id": 32,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Oreo -12cm",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756307412983blob"
+  },
+  {
+    "id": 33,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Kit Kat",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756318616835blob"
+  },
+  {
+    "id": 34,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Chocolate Black",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756307228671blob"
+  },
+  {
+    "id": 35,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Ovomaltine",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756307479870blob"
+  },
+  {
+    "id": 36,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Nutella com morango- 12cm",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756307538232blob"
+  },
+  {
+    "id": 37,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Ninho com Nutella - 12cm -",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756307538232blob"
+  },
+  {
+    "id": 38,
+    "categoria": "Pasteis Doces",
+    "nome": "Pastel de Nutella - 12cm",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756307538232blob"
+  },
+  {
+    "id": 39,
+    "categoria": "Massas",
+    "nome": "Fettuccine Brabo do sertão de carne",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1766002620504blob"
+  },
+  {
+    "id": 41,
+    "categoria": "Massas",
+    "nome": "Fettuccine encanto do mar de camarão",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1766002726744blob"
+  },
+  {
+    "id": 42,
+    "categoria": "Massas",
+    "nome": "Fettuccine pai d’ egua a bolonhesa",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1766002837934blob"
+  },
+  {
+    "id": 45,
+    "categoria": "Burgers",
+    "nome": "Cangaceiro Do Mar",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756319616038blob"
+  },
+  {
+    "id": 46,
+    "categoria": "Burgers",
+    "nome": "Estribado",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756311896189blob"
+  },
+  {
+    "id": 47,
+    "categoria": "Burgers",
+    "nome": "Matuto",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756311616086blob"
+  },
+  {
+    "id": 48,
+    "categoria": "Burgers",
+    "nome": "Porrêta",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756311672261blob"
+  },
+  {
+    "id": 49,
+    "categoria": "Burgers",
+    "nome": "Caipira",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756311699684blob"
+  },
+  {
+    "id": 50,
+    "categoria": "Burgers",
+    "nome": "Esfomeado",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756311866670blob"
+  },
+  {
+    "id": 51,
+    "categoria": "Burgers",
+    "nome": "Invocado Basic",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756311516314blob"
+  },
+  {
+    "id": 52,
+    "categoria": "Burgers",
+    "nome": "Burguer KIDS",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1766002889102blob"
+  },
+  {
+    "id": 53,
+    "categoria": "Bebidas",
+    "nome": "água com gás",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317819510blob"
+  },
+  {
+    "id": 54,
+    "categoria": "Bebidas",
+    "nome": "Agua Mineral",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317692100blob"
+  },
+  {
+    "id": 55,
+    "categoria": "Bebidas",
+    "nome": "Cajuína - 1lts",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317678693blob"
+  },
+  {
+    "id": 56,
+    "categoria": "Bebidas",
+    "nome": "CAJUINA SAO GERARDO LATA 350ML",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1760105171298blob"
+  },
+  {
+    "id": 57,
+    "categoria": "Bebidas",
+    "nome": "CAJUINA SAO GERARDO ZERO",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1760105341983blob"
+  },
+  {
+    "id": 58,
+    "categoria": "Bebidas",
+    "nome": "Coca Cola - Lata 350ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317593412blob"
+  },
+  {
+    "id": 59,
+    "categoria": "Bebidas",
+    "nome": "Coca cola 1Litro",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1760104378707blob"
+  },
+  {
+    "id": 60,
+    "categoria": "Bebidas",
+    "nome": "Coca Cola Zero - Lata 350ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317603599blob"
+  },
+  {
+    "id": 61,
+    "categoria": "Bebidas",
+    "nome": "Coca cola zero 1litro",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1760104373128blob"
+  },
+  {
+    "id": 62,
+    "categoria": "Bebidas",
+    "nome": "Fanta Laranja - Lata 350ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756318701916blob"
+  },
+  {
+    "id": 63,
+    "categoria": "Bebidas",
+    "nome": "Fanta Uva - Lata 350ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756318677664blob"
+  },
+  {
+    "id": 64,
+    "categoria": "Bebidas",
+    "nome": "Guaraná - Lata 350ml",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317380964blob"
+  },
+  {
+    "id": 65,
+    "categoria": "Bebidas",
+    "nome": "Guaraná Antarctica - 1lts",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1756317542211blob"
+  },
+  {
+    "id": 66,
+    "categoria": "Bebidas",
+    "nome": "H2OH LIMONETO",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1762986692524blob"
+  },
+  {
+    "id": 68,
+    "categoria": "Sucos",
+    "nome": "Acerola",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761773253872blob"
+  },
+  {
+    "id": 69,
+    "categoria": "Sucos",
+    "nome": "Goiaba",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761605846095blob"
+  },
+  {
+    "id": 70,
+    "categoria": "Sucos",
+    "nome": "Laranja",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761769445242blob"
+  },
+  {
+    "id": 71,
+    "categoria": "Sucos",
+    "nome": "Manga",
+    "url": "https://client-assets.anota.ai/produtos/60ef4e82eafffa0022770f81/-1761605891143blob"
+  }
+]

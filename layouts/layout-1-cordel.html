@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kibite | Layout 1: Cordel</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Zilla+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta: #17130f; --amarelo: #f7c62f; --rosa: #f3a3b1; --azul: #93c9e4; --verde: #a5d08a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 17px/1.45 "Zilla Slab", Georgia, serif; color: var(--tinta); background: var(--amarelo); }
+a { color: inherit; }
+.largura { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+h1, h2, h3, .logo { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; line-height: 1.02; }
+
+header .largura { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-top: 18px; padding-bottom: 18px; }
+.logo { font-size: 28px; text-decoration: none; }
+nav { display: flex; gap: 24px; font-weight: 600; }
+
+.capa { border: 5px solid var(--tinta); outline: 2px solid var(--tinta); outline-offset: 5px; margin: 8px 0 52px; display: grid; grid-template-columns: 1.1fr 1fr; overflow: hidden; }
+.capa-texto { padding: 56px 24px 56px 48px; align-self: center; }
+h1 { font-size: clamp(44px, 6.4vw, 88px); }
+.capa-texto p { font-size: 21px; margin: 20px 0 28px; }
+.botao { display: inline-block; background: var(--tinta); color: #fff; font: 700 17px "Zilla Slab", Georgia, serif; border: 0; padding: 12px 22px; text-decoration: none; cursor: pointer; }
+.gravura { position: relative; background: var(--tinta); color: var(--amarelo); --corte: var(--tinta); min-height: 380px; display: grid; place-items: center; }
+.gravura .raios { position: absolute; inset: 0; background: repeating-conic-gradient(from 0deg at 50% 62%, var(--amarelo) 0 5deg, transparent 5deg 15deg); mask: radial-gradient(circle at 50% 62%, transparent 0 210px, #000 211px); }
+.gravura svg { position: relative; width: 350px; max-width: 80%; margin-top: 30px; }
+
+.pedidos { background: var(--tinta); color: #fff; padding: 44px 0 52px; }
+.pedidos h2 { font-size: 34px; margin-bottom: 24px; }
+.folhetos { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.folheto { color: var(--tinta); padding: 14px; display: flex; flex-direction: column; min-height: 230px; }
+.folheto:nth-child(4n+1) { background: var(--rosa); --corte: var(--rosa); }
+.folheto:nth-child(4n+2) { background: var(--azul); --corte: var(--azul); }
+.folheto:nth-child(4n+3) { background: var(--verde); --corte: var(--verde); }
+.folheto:nth-child(4n) { background: var(--amarelo); --corte: var(--amarelo); }
+.folheto h3 { font-size: 19px; }
+.folheto svg { width: 100%; height: 90px; margin: auto 0; }
+.folheto span { border-top: 2px solid; padding-top: 8px; font-weight: 700; font-size: 16px; }
+
+.categoria { padding: 56px 0; background: var(--papel); --corte: var(--papel); }
+.categoria:nth-child(4n+1) { --papel: var(--rosa); }
+.categoria:nth-child(4n+2) { --papel: var(--azul); }
+.categoria:nth-child(4n+3) { --papel: var(--verde); }
+.categoria:nth-child(4n) { --papel: var(--amarelo); }
+.categoria .largura { display: grid; grid-template-columns: 270px 1fr; gap: 52px; }
+.categoria h2 { font-size: 40px; margin-bottom: 20px; }
+.categoria .lado svg { width: 200px; }
+.itens { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; list-style: none; align-content: start; }
+.itens li { border-top: 2px solid var(--tinta); padding: 14px 0 20px; display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; align-content: start; }
+.itens strong { font-size: 19px; line-height: 1.2; }
+.itens .valor { font-weight: 700; white-space: nowrap; }
+.itens p { font-size: 16px; }
+.itens button { align-self: end; background: none; border: 0; border-bottom: 2px solid; font: 700 16px "Zilla Slab", Georgia, serif; color: inherit; cursor: pointer; height: 26px; }
+@media (max-width: 800px) {
+  .largura { padding: 0 18px; }
+  .capa { grid-template-columns: 1fr; margin: 8px 6px 40px; }
+  .capa-texto { padding: 30px 22px; }
+  .gravura { min-height: 250px; }
+  .gravura svg { width: 210px; }
+  .gravura .raios { mask: radial-gradient(circle at 50% 62%, transparent 0 130px, #000 131px); }
+  .folhetos { grid-template-columns: 1fr 1fr; }
+  .categoria .largura { grid-template-columns: 1fr; gap: 20px; }
+  .categoria .lado { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .categoria h2 { font-size: 32px; margin: 0; }
+  .categoria .lado svg { width: 96px; flex: none; }
+  .itens { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header><div class="largura">
+  <a class="logo" href="#inicio">Kibite</a>
+  <nav><a href="#cardapio">Produtos</a><a href="#contato">Contato</a></nav>
+</div></header>
+<div class="largura" id="inicio"><section class="capa">
+  <div class="capa-texto"><h1>Sentiu fome? Kibite!</h1><p>As compras online da Arriégua, num lugar só.</p><a class="botao" href="#cardapio">Ver produtos</a></div>
+  <div class="gravura"><div class="raios"></div><div id="gravura" style="display:contents"></div></div>
+</section></div>
+<section class="pedidos"><div class="largura"><h2>Mais pedidos</h2><div class="folhetos" id="mais"></div></div></section>
+<main id="cardapio"></main>
+<script src="dados.js"></script><script src="base.js"></script>
+<script>
+document.getElementById("gravura").innerHTML = desenho("pastel");
+document.getElementById("mais").innerHTML = maisPedidos.map(p => `<article class="folheto"><h3>${p.nome}</h3>${desenho(p.categoria)}<span>${preco(p.preco)}</span></article>`).join("");
+document.getElementById("cardapio").innerHTML = CATALOGO.categorias.map(c => `<section class="categoria" id="${ancora(c)}"><div class="largura">
+  <div class="lado"><h2>${c.nome}</h2>${desenho(c.nome)}</div>
+  <ul class="itens">${c.produtos.map(p => `<li><strong>${p.nome}</strong><span class="valor">${preco(p.preco)}</span><p>${p.descricao || ""}</p><button type="button">Adicionar</button></li>`).join("")}</ul>
+</div></section>`).join("");
+</script>
+</body>
+</html>
