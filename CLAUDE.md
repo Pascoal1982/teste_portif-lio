@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Kibite, a digital menu / online ordering site, currently set up for Arriégua (a pastelaria). A static, single-page site in plain HTML, CSS and JavaScript: no framework, dependencies, linter or test suite.
+Kibite, a digital menu / online ordering site, currently set up under the placeholder store name "Piloto" (the menu comes from a pastelaria). A static, single-page site in plain HTML, CSS and JavaScript: no framework, dependencies, linter or test suite.
 
 All site text, code comments, identifiers, JSON keys and script messages are in Brazilian Portuguese.
 

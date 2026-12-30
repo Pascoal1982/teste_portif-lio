@@ -26,7 +26,7 @@
         [14,"Pastéis Especiais","Fogo do sertao"],
         [15,"Pastéis Especiais","Camarão do sertão"],
         [16,"Pastéis Especiais","Esticado"],
-        [17,"Pastéis Especiais","Arriégua"],
+        [17,"Pastéis Especiais","Piloto"],
         [18,"Pastéis Especiais","Arretado de Frango"],
         [19,"Pastéis Especiais","Arretado de Carne"],
         [20,"Pastéis Especiais","Cangaceiro"],

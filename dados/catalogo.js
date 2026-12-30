@@ -1,6 +1,6 @@
 // Gerado pelo atualizar-site.ps1. Não edite: mude o produtos.json e rode o script.
 const CATALOGO = {
-  "loja": "Arriégua Pastelaria",
+  "loja": "Piloto",
   "moeda": "BRL",
   "pedido_minimo": 4.0,
   "coletado_em": "2026-12-27",
@@ -150,7 +150,7 @@ const CATALOGO = {
         {
           "id": 17,
           "ordem": 4,
-          "nome": "Arriégua",
+          "nome": "Piloto",
           "descricao": "Carne de sol, filé de frango, queijo, calabresa, requeijão cremoso e temperos especiais.",
           "preco": null
         },
