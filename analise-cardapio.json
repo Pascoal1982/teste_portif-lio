@@ -1,0 +1,131 @@
+{
+  "titulo": "Análise do cardápio: massas e cervejas",
+  "data": "2026-12-27",
+  "loja": {
+    "nome": "Piloto",
+    "plataforma": "Anota AI",
+    "url": "https://pedido.anota.ai/loja/arrieguapastelaria"
+  },
+  "moeda": "BRL",
+  "escopo": "Nada foi adicionado ao carrinho; as etapas depois de \"Avançar\" não foram verificadas.",
+  "massas": [
+    {
+      "nome": "Fettuccine Brabo do sertão de carne",
+      "tem_foto": true,
+      "preco_unico": null,
+      "opcoes": {
+        "obrigatorio": true,
+        "maximo": 1,
+        "itens": [
+          { "nome": "P/ 2 Pessoas", "pessoas": 2, "preco": 59.00 },
+          { "nome": "P/ 3 Pessoas", "pessoas": 3, "preco": 79.00 }
+        ]
+      },
+      "problemas": []
+    },
+    {
+      "nome": "Fettuccine Maria Izabel de carne",
+      "tem_foto": false,
+      "preco_unico": null,
+      "opcoes": {
+        "obrigatorio": true,
+        "maximo": 1,
+        "itens": [
+          { "nome": "P/ 2 Pessoas", "pessoas": 2, "preco": 59.00 },
+          { "nome": "P/ 3 Pessoas", "pessoas": 3, "preco": 79.00 }
+        ]
+      },
+      "problemas": ["Sem foto"]
+    },
+    {
+      "nome": "Fettuccine encanto do mar de camarão",
+      "tem_foto": true,
+      "preco_unico": null,
+      "opcoes": {
+        "obrigatorio": true,
+        "maximo": 1,
+        "itens": [
+          { "nome": "P/ 2 Pessoas", "pessoas": 2, "preco": 69.00 },
+          { "nome": "P/ 3 Pessoas", "pessoas": 3, "preco": 95.00 }
+        ]
+      },
+      "problemas": []
+    },
+    {
+      "nome": "Fettuccine pai d'égua a bolonhesa",
+      "tem_foto": true,
+      "preco_unico": null,
+      "opcoes": null,
+      "problemas": [
+        "Sem tamanho e sem preço",
+        "Botão \"Avançar\" ativo com R$ 0,00"
+      ]
+    },
+    {
+      "nome": "Fettuccine marrébom franbacon",
+      "tem_foto": false,
+      "preco_unico": null,
+      "opcoes": {
+        "obrigatorio": true,
+        "maximo": 1,
+        "itens": [
+          { "nome": "P/ 2 Pessoas", "pessoas": 2, "preco": 59.00 },
+          { "nome": "P/ 3 Pessoas", "pessoas": 3, "preco": 79.00 }
+        ]
+      },
+      "problemas": ["Sem foto"]
+    },
+    {
+      "nome": "Filé à parmegiana",
+      "tem_foto": false,
+      "preco_unico": 69.00,
+      "opcoes": null,
+      "problemas": ["Sem foto", "Não informa quantas pessoas serve"]
+    }
+  ],
+  "cervejas": {
+    "nome": "Cervejas",
+    "categoria": "Bebidas",
+    "tem_foto": false,
+    "opcoes": {
+      "obrigatorio": false,
+      "maximo": 1,
+      "itens": [
+        { "nome": "Budweiser", "volume_ml": 330, "preco": 12.00 },
+        { "nome": "Spaten", "volume_ml": 330, "preco": 12.00 },
+        { "nome": "Heineken", "volume_ml": 330, "preco": 12.00 },
+        { "nome": "Stella", "volume_ml": 330, "preco": 12.00 },
+        { "nome": "Corona", "volume_ml": 330, "preco": 12.00 },
+        { "nome": "Corona zero", "volume_ml": null, "preco": 12.00 }
+      ]
+    },
+    "problemas": [
+      "Sem foto, preço ou descrição na lista",
+      "Escolha não obrigatória: botão \"Avançar\" ativo com R$ 0,00",
+      "Só permite uma marca por vez",
+      "Sem aviso de maior de 18 anos nessa tela"
+    ]
+  },
+  "recomendacoes": [
+    {
+      "titulo": "Bloquear erros de cadastro",
+      "descricao": "Não publicar produto sem preço nem deixar avançar com R$ 0,00."
+    },
+    {
+      "titulo": "Mostrar \"a partir de\" na lista",
+      "descricao": "Exibir o menor preço dos itens que têm opções."
+    },
+    {
+      "titulo": "Botões de + e − em cada cerveja",
+      "descricao": "Permitir várias marcas no mesmo pedido, na mesma tela."
+    },
+    {
+      "titulo": "Sugerir complementos",
+      "descricao": "Por exemplo, uma bebida ao escolher a massa."
+    },
+    {
+      "titulo": "Avisar o lojista",
+      "descricao": "Apontar os itens sem foto ou descrição."
+    }
+  ]
+}
